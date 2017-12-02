@@ -5,7 +5,6 @@ Format polecenia:
 
     {
         "command":  NAZWA_POLECENIA,
-        "id":       UNIKALNE_ID_POLECENIA,
         "args":     ARGUMENTY_POLECENIA
     }
 
@@ -13,7 +12,6 @@ Przykładowe polecenie:
 
     {
         "command": "put_card",
-        "id": 123,
         "args": {
                 "card_id": 123456,
                 "row": 1
