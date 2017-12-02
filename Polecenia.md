@@ -29,7 +29,7 @@ Ustawia nazwę użytkownika
 |---------------|--------|-------------------------------------------|
 |`nickname`     |`string`|nazwa użytkownika                          |
 
-**Odpowiedź:** [`SetNicknameResponse`](Odpowiedzi#setnicknameresponse`)
+**Odpowiedź:** [`SetNicknameResponse`](Odpowiedzi#setnicknameresponse)
 
 ## `get_players`
 Pobiera listę graczy
