@@ -29,7 +29,7 @@ Ustawia nazwę użytkownika
 |---------------|--------|-------------------------------------------|
 |`nickname`     |`string`|nazwa użytkownika                          |
 
-**Odpowiedź:** [`boolean`](Odpowiedzi#boolean)
+**Odpowiedź:** [`SetNicknameResponse`](Odpowiedzi#setnicknameresponse`)
 
 `true` - jeśli się powiodło, `false` - w przeciwnym razie
 
