@@ -20,14 +20,23 @@ Przykładowa odpowiedź:
 
 # Typy odpowiedzi
 
-## `SetNicknameResponse`
-Odpowiedź na ustawienie nazwy użytkownika
+## `BooleanResponse`
 
 **Pola**
 
 |nazwa          |typ                            |opis                                                 |
 |---------------|-------------------------------|-----------------------------------------------------|
 |`success`      |`boolean`                      |`true` jeśli się powiodło, `false` w przeciwnym razie|
+
+## `SetNicknameResponse`
+**Alias** [`BooleanResponse`](#booleanresponse) 
+
+Odpowiedź na ustawienie nazwy użytkownika. 
+
+## `RequestGameResponse`
+**Alias** [`BooleanResponse`](#booleanresponse) 
+
+Odpowiedź na prośbę o zagarnie partii. 
 
 ## `PlayerList`
 Lista [`Player`](#player)
