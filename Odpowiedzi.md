@@ -11,7 +11,7 @@ Format odpowiedzi:
 Przykładowa odpowiedź:
 
     {
-        "type": "boolean",
+        "type": "SetNicknameResponse",
         "response": true
     }
 
@@ -19,6 +19,9 @@ Przykładowa odpowiedź:
 
 ## `boolean`
 Odpowiedź typu boolean. Przyjmuje wartości `true` lub `false`.
+
+## `SetNicknameResponse`
+Alias [`boolean`](#boolean)
 
 ## `Player`
 Gracz
