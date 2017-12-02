@@ -17,7 +17,7 @@ Przykładowa odpowiedź:
 
 # Typy odpowiedzi
 
-## `BooleanResponse`
+## `boolean`
 Odpowiedź typu boolean. Przyjmuje wartości `true` lub `false`.
 
 ## `Player`
