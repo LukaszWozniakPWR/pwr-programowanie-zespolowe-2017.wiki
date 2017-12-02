@@ -31,8 +31,6 @@ Ustawia nazwę użytkownika
 
 **Odpowiedź:** [`SetNicknameResponse`](Odpowiedzi#setnicknameresponse`)
 
-`true` - jeśli się powiodło, `false` - w przeciwnym razie
-
 ## `get_players`
 Pobiera listę graczy
 
