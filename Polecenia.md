@@ -22,6 +22,17 @@ Przykładowe polecenie:
 
 # Lista poleceń
 
+## `set_nickname`
+Ustawia nazwę użytkownika
+
+**Argumenty**
+
+|nazwa          |typ     |opis                                       |
+|---------------|--------|-------------------------------------------|
+|`nickname`     |`string`|nazwa użytkownika                          |
+
+**Odpowiedź:** [`SetNicknameResponse`](Odpowiedzi#setnicknameresponse)
+
 ## `get_players`
 Pobiera listę graczy
 
