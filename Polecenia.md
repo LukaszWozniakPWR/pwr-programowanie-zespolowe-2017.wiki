@@ -39,6 +39,17 @@ Brak
 
 **Odpowiedź:** [`PlayerList`](Odpowiedzi#playerlist)
 
+## `request_game`
+Prośba o zagranie partii.
+
+**Argumenty**
+
+|nazwa          |typ     |opis                                              |
+|---------------|--------|--------------------------------------------------|
+|`nickname`     |`string`|nazwa użytkownika, do którego wysyłana jest prośba|
+
+**Odpowiedź:** [`RequestGameResponse`](Odpowiedzi#requestgameresponse)
+
 ## `put_card`
 Wykłada kartę na stół
 
