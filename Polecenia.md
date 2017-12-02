@@ -31,7 +31,9 @@ Ustawia nazwę użytkownika
 |---------------|--------|-------------------------------------------|
 |`nickname`     |`string`|nazwa użytkownika                          |
 
-**Odpowiedź:** [`SetNicknameResponse`](Odpowiedzi#setnicknameresponse)
+**Odpowiedź:** [`BooleanResponse`](Odpowiedzi#booleanresponse)
+
+`true` - jeśli się powiodło, `false` - w przeciwnym razie
 
 ## `get_players`
 Pobiera listę graczy
