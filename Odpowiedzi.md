@@ -21,6 +21,7 @@ Przykładowa odpowiedź:
 
 ## `SetNicknameResponse`
 Odpowiedź na ustawienie nazwy użytkownika
+
 **Pola**
 
 |nazwa          |typ                            |opis                                                 |
