@@ -37,7 +37,7 @@ Pobiera listę graczy
 **Argumenty**
 Brak
 
-**Odpowiedź:** Lista [`Players`](Odpowiedzi#player)
+**Odpowiedź:** [`PlayerList`](Odpowiedzi#playerlist)
 
 ## `put_card`
 Wykłada kartę na stół
