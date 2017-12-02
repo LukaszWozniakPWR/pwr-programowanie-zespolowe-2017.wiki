@@ -12,16 +12,20 @@ Przykładowa odpowiedź:
 
     {
         "type": "SetNicknameResponse",
-        "response": true
+        "response": {
+            "success": true
+        }
     }
 
 # Typy odpowiedzi
 
-## `boolean`
-Odpowiedź typu boolean. Przyjmuje wartości `true` lub `false`.
-
 ## `SetNicknameResponse`
-Alias [`boolean`](#boolean)
+Odpowiedź na ustawienie nazwy użytkownika
+**Pola**
+
+|nazwa          |typ                            |opis                                                 |
+|---------------|-------------------------------|-----------------------------------------------------|
+|`success`      |`boolean`                      |`true` jeśli się powiodło, `false` w przeciwnym razie|
 
 ## `Player`
 Gracz
