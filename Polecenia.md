@@ -1,5 +1,5 @@
 # Format poleceń
-Polecenia są w formacie JSON. Polecenie składa się z nazwy polecenia, unikalnego dla połączenia id polecenia i argumentów polecenia. 
+Polecenia są w formacie JSON. Polecenie składa się z nazwy polecenia i argumentów polecenia. 
 
 Format polecenia:
 
