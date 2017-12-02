@@ -28,7 +28,7 @@ Pobiera listę graczy
 **Argumenty**
 Brak
 
-**Odpowiedź:** Lista [`Players`](responses#player)
+**Odpowiedź:** Lista [`Players`](Odpowiedzi#player)
 
 ## `put_card`
 Wykłada kartę na stół
@@ -40,4 +40,4 @@ Wykłada kartę na stół
 |`card_id`      |`int`  |unikalne id karty                          |
 |`row`          |`int`  |numer rzędu do którego kładzie się kartę   |
 
-**Odpowiedź:** [`PutCardResponse`](responses#putcardresponse)
+**Odpowiedź:** [`PutCardResponse`](Odpowiedzi#putcardresponse)
