@@ -17,6 +17,7 @@ Przykładowa odpowiedź:
         }
     }
 
+
 # Typy odpowiedzi
 
 ## `SetNicknameResponse`
@@ -27,6 +28,9 @@ Odpowiedź na ustawienie nazwy użytkownika
 |nazwa          |typ                            |opis                                                 |
 |---------------|-------------------------------|-----------------------------------------------------|
 |`success`      |`boolean`                      |`true` jeśli się powiodło, `false` w przeciwnym razie|
+
+## `PlayerList`
+Lista [`Player`](#player)
 
 ## `Player`
 Gracz
