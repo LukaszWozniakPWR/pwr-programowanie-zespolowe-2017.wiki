@@ -13,11 +13,20 @@ Przykładowa odpowiedź:
     {
         "id": 123,
         "response": {
-            "status": "success"
+            "status": true
          }
     }
 
 # Typy odpowiedzi
+
+## `BooleanResponse`
+Odpowiedź typu boolean
+
+**Pola**
+
+|nazwa          |typ                            |opis                                       |
+|---------------|-------------------------------|-------------------------------------------|
+|`value`        |`boolean`                      |wartość true lub false                     |
 
 ## `Player`
 Gracz
