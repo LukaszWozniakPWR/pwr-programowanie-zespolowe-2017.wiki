@@ -1,32 +1,24 @@
 # Format odpowiedzi
-Odpowiedzi są w formacie JSON. Polecenie składa się z id polecenia na które wysyłana jest odpowiedź i właściwej odpowiedzi. 
+Odpowiedzi są w formacie JSON. Polecenie składa się z typu odpowiedzi i właściwej odpowiedzi. 
 
 Format odpowiedzi:
 
     {
-        "id":       UNIKALNE_ID_POLECENIA,
+        "type":     TYP_ODPOWIEDZI,
         "response": ODPOWIEDŹ
     }
 
 Przykładowa odpowiedź:
 
     {
-        "id": 123,
-        "response": {
-            "status": true
-         }
+        "type": "BooleanResponse",
+        "response": true
     }
 
 # Typy odpowiedzi
 
 ## `BooleanResponse`
 Odpowiedź typu boolean
-
-**Pola**
-
-|nazwa          |typ                            |opis                                       |
-|---------------|-------------------------------|-------------------------------------------|
-|`value`        |`boolean`                      |wartość true lub false                     |
 
 ## `Player`
 Gracz
