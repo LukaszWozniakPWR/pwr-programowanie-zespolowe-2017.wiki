@@ -11,14 +11,14 @@ Format odpowiedzi:
 Przykładowa odpowiedź:
 
     {
-        "type": "BooleanResponse",
+        "type": "boolean",
         "response": true
     }
 
 # Typy odpowiedzi
 
 ## `BooleanResponse`
-Odpowiedź typu boolean
+Odpowiedź typu boolean. Przyjmuje wartości `true` lub `false`.
 
 ## `Player`
 Gracz
