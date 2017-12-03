@@ -4,15 +4,15 @@ Odpowiedzi są w formacie JSON. Polecenie składa się z typu odpowiedzi i wła�
 Format odpowiedzi:
 
     {
-        "type":     TYP_ODPOWIEDZI,
-        "response": ODPOWIEDŹ
+        "type":         TYP_ODPOWIEDZI,
+        TYP_ODPOWIEDZI: ODPOWIEDŹ
     }
 
 Przykładowa odpowiedź:
 
     {
         "type": "SetNicknameResponse",
-        "response": {
+        "SetNicknameResponse": {
             "success": true
         }
     }
@@ -45,7 +45,14 @@ Odpowiedź na prośbę o zagarnie partii.
 
 
 ## `PlayerList`
-Lista [`Player`](#player)
+Lista graczy
+
+**Pola**
+
+|nazwa          |typ                            |opis                                                 |
+|---------------|-------------------------------|-----------------------------------------------------|
+|`players`      |[`Player[]`](#player)          |Lista graczy                                         |
+
 
 ## `Player`
 Gracz
