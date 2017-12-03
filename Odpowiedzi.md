@@ -43,6 +43,14 @@ Odpowiedź na prośbę o zagarnie partii.
 |`success`      |`boolean`                      |`true` jeśli się powiodło, `false` w przeciwnym razie|
 |`nickname`     |`string`                       |nazwa gracza do którego wysłano prośbę               |
 
+## `RequestGame`
+Prośba o zagarnie partii. 
+
+**Pola**
+
+|nazwa          |typ                            |opis                                                 |
+|---------------|-------------------------------|-----------------------------------------------------|
+|`nickname`     |`string`                       |nazwa gracza, który wysłał prośbę                    |
 
 ## `PlayerList`
 Lista graczy
