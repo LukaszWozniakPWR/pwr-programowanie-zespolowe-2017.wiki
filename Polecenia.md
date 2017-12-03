@@ -50,6 +50,17 @@ Prośba o zagranie partii.
 
 **Odpowiedź:** [`RequestGameResponse`](Odpowiedzi#requestgameresponse)
 
+## `reject_request_game`
+Odrzucenie prośby o zagranie partii.
+
+**Argumenty**
+
+|nazwa          |typ     |opis                                              |
+|---------------|--------|--------------------------------------------------|
+|`nickname`     |`string`|nazwa użytkownika, który wysłał prośbę            |
+
+**Odpowiedź:** brak
+
 ## `put_card`
 Wykłada kartę na stół
 
