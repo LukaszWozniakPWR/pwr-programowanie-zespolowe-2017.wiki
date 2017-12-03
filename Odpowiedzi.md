@@ -34,9 +34,15 @@ Przykładowa odpowiedź:
 Odpowiedź na ustawienie nazwy użytkownika. 
 
 ## `RequestGameResponse`
-**Alias** [`BooleanResponse`](#booleanresponse) 
-
 Odpowiedź na prośbę o zagarnie partii. 
+
+**Pola**
+
+|nazwa          |typ                            |opis                                                 |
+|---------------|-------------------------------|-----------------------------------------------------|
+|`success`      |`boolean`                      |`true` jeśli się powiodło, `false` w przeciwnym razie|
+|`nickname`     |`string`                       |nazwa gracza do którego wysłano prośbę               |
+
 
 ## `PlayerList`
 Lista [`Player`](#player)
