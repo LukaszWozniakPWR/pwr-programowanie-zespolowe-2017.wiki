@@ -20,6 +20,9 @@ Przykładowe polecenie:
 
 # Lista poleceń
 
+## `Pong`
+Odpowiedź klienta na żądanie [`Ping`](Odpowiedzi#pong). 
+
 ## `set_nickname`
 Ustawia nazwę użytkownika
 
