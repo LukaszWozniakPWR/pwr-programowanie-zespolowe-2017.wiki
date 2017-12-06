@@ -20,6 +20,10 @@ Przykładowa odpowiedź:
 
 # Typy odpowiedzi
 
+## `Ping`
+Serwer wysyła `ping` aby sprawdzić czy klient jest podłączony. Klient musi odpowiedzieć na to żądanie (zalecane [`Pong`](Polecenia#pong)). 
+
+
 ## `BooleanResponse`
 
 **Pola**
