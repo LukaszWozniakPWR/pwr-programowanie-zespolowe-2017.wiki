@@ -69,9 +69,18 @@ Wykłada kartę na stół
 
 **Argumenty**
 
-|nazwa          |typ    |opis                                       |
-|---------------|-------|-------------------------------------------|
-|`card_id`      |`int`  |unikalne id karty                          |
-|`row`          |`int`  |numer rzędu do którego kładzie się kartę   |
+|nazwa          |typ    |opis                                         |
+|---------------|-------|---------------------------------------------|
+|`cardNumber`   |`int`  |numer karty z ręki (indeks w tablicy, baza 0)|
+|`row`          |`int`  |numer rzędu do którego kładzie się kartę     |
 
 **Odpowiedź:** [`PutCardResponse`](Odpowiedzi#putcardresponse)
+
+
+## `pass`
+Pass
+
+**Argumenty**
+Brak
+
+**Odpowiedź:** [`PassResponse`](Odpowiedzi#passcardresponse)
