@@ -85,5 +85,80 @@ Stan gracza.
 
 |nazwa      |opis               |
 |-----------|-------------------|
-|FREE       |wolny              |
-|PLAYING    |w trakcie gry      |
+|`FREE`     |wolny              |
+|`PLAYING`  |w trakcie gry      |
+
+
+## `GameStartedResponse`
+Rozpoczęcie gry. Alias dla [`GameState`](#gamestate)
+
+## `GameState`
+Stan gry.
+
+**Pola**
+
+|nazwa          |typ                              |opis                                       |
+|---------------|---------------------------------|-------------------------------------------|
+|`opponent`     |[`Player`](#player)              |przeciwnik                                 |
+|`opponentState`|[`OpponentState`](#opponentstate)|stan gry przeciwnika                       |
+|`selfState`    |[`SelfState`](#selfstate)        |stan gry gracza                            |
+|`turn`         |[`Turn`](#turn)                  |wskazuje czyja tura                        |
+
+
+## `OpponentState`
+Stan gry przeciwnika.
+
+**Pola**
+
+|nazwa          |typ                              |opis                                       |
+|---------------|---------------------------------|-------------------------------------------|
+|`passed`       |`boolean`                        |czy gracz spasował                         |
+|`score`        |`int`                            |ilość punktów gracza                       |
+|`frontRow`     |TBD                              |pierwszy rząd                              |
+|`middleRow`    |TBD                              |środkowy rząd                              |
+|`rearRow`      |TBD                              |tylny rząd                                 |
+
+
+## `SelfState`
+Stan gry gracza. Dziedziczy po [`OpponentState`](#opponentstate).
+
+**Pola**
+Dodatkowo:
+
+|nazwa          |typ                              |opis                                       |
+|---------------|---------------------------------|-------------------------------------------|
+|`hand`         |TBD                              |karty w ręce                               |
+|`graveyard`    |TBD                              |karty na stosie kart odrzuconych           |
+
+
+## `Turn`
+**(typ wyliczeniowy)**
+
+Tura.
+
+**Wartości**
+
+|nazwa      |opis               |
+|-----------|-------------------|
+|`YOUR`     |tura gracza        |
+|`OPPONENT` |tura przeciwnika   |
+
+
+## `ActionResponse`
+Odpowiedź na ruch/akcję gracza. Dziedziczy po [`BooleanResponse`](#booleanresponse).
+
+**Pola**
+Dodatkowo:
+
+|nazwa          |typ                              |opis                                       |
+|---------------|---------------------------------|-------------------------------------------|
+|`game`         |[`GameState`](#gamestate)        |stan gry po akcji gracza                   |
+
+
+## `PutCardResponse`
+Położenie karty. Alias dla [`ActionResponse`](#actionresponse)
+
+
+## `PassResponse`
+Spasowanie. Alias dla [`ActionResponse`](#actionresponse)
+
