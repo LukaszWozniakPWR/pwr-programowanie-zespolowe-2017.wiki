@@ -114,9 +114,9 @@ Stan gry przeciwnika.
 |---------------|---------------------------------|-------------------------------------------|
 |`passed`       |`boolean`                        |czy gracz spasował                         |
 |`score`        |`int`                            |ilość punktów gracza                       |
-|`frontRow`     |TBD                              |pierwszy rząd                              |
-|`middleRow`    |TBD                              |środkowy rząd                              |
-|`rearRow`      |TBD                              |tylny rząd                                 |
+|`frontRow`     |[`Row[]`](#row                   |pierwszy rząd                              |
+|`middleRow`    |[`Row[]`](#row)                  |środkowy rząd                              |
+|`rearRow`      |[`Row[]`](#row)                  |tylny rząd                                 |
 
 
 ## `SelfState`
@@ -127,8 +127,29 @@ Dodatkowo:
 
 |nazwa          |typ                              |opis                                       |
 |---------------|---------------------------------|-------------------------------------------|
-|`hand`         |TBD                              |karty w ręce                               |
-|`graveyard`    |TBD                              |karty na stosie kart odrzuconych           |
+|`hand`         |[`Card[]`](#card)                |karty w ręce                               |
+|`graveyard`    |[`Card[]`](#card)                |karty na stosie kart odrzuconych           |
+
+
+## `Row`
+Rząd kart.
+
+**Pola**
+
+|nazwa          |typ                              |opis                                       |
+|---------------|---------------------------------|-------------------------------------------|
+|`elements`     |[`Card[]`](#card)                |karty w ręce                               |
+|`effects`       |[`Effect[]`](#effect)              |efekty działające na rząd                  |
+
+
+## `Card`
+Karta.
+
+**Pola**
+
+|nazwa          |typ                              |opis                                       |
+|---------------|---------------------------------|-------------------------------------------|
+|`name`         |`string`                         |nazwa karty (nazwa klasy karty)            |
 
 
 ## `Turn`
@@ -142,6 +163,19 @@ Tura.
 |-----------|-------------------|
 |`YOUR`     |tura gracza        |
 |`OPPONENT` |tura przeciwnika   |
+
+
+## `Effect`
+**(typ wyliczeniowy)**
+
+Efekt.
+
+**Wartości**
+
+|nazwa            |opis                                            |
+|-----------------|------------------------------------------------|
+|`COMMANDERS_HORN`|róg dowódcy - podwaja punkty w rzędzie          |
+|`BAD_WEATHER`    |zła pogoda - zmniejsza bazową ilość punktów do 1|
 
 
 ## `ActionResponse`
