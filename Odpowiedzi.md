@@ -114,9 +114,9 @@ Stan gry przeciwnika.
 |---------------|---------------------------------|-------------------------------------------|
 |`passed`       |`boolean`                        |czy gracz spasował                         |
 |`score`        |`int`                            |ilość punktów gracza                       |
-|`frontRow`     |[`Row[]`](#row                   |pierwszy rząd                              |
-|`middleRow`    |[`Row[]`](#row)                  |środkowy rząd                              |
-|`rearRow`      |[`Row[]`](#row)                  |tylny rząd                                 |
+|`frontRow`     |[`Row`](#row)                    |pierwszy rząd                              |
+|`middleRow`    |[`Row`](#row)                    |środkowy rząd                              |
+|`rearRow`      |[`Row`](#row)                    |tylny rząd                                 |
 
 
 ## `SelfState`
