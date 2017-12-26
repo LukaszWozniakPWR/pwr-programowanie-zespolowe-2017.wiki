@@ -117,6 +117,7 @@ Stan gry przeciwnika.
 |`frontRow`     |[`Row`](#row)                    |pierwszy rząd                              |
 |`middleRow`    |[`Row`](#row)                    |środkowy rząd                              |
 |`rearRow`      |[`Row`](#row)                    |tylny rząd                                 |
+|`handLength`   |`int`                            |ilość kart w ręce                          |
 
 
 ## `SelfState`
