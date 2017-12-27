@@ -100,6 +100,7 @@ Stan gry.
 |nazwa          |typ                              |opis                                       |
 |---------------|---------------------------------|-------------------------------------------|
 |`opponent`     |[`Player`](#player)              |przeciwnik                                 |
+|`self`         |[`Player`](#player)              |gracz                                      |
 |`opponentState`|[`OpponentState`](#opponentstate)|stan gry przeciwnika                       |
 |`selfState`    |[`SelfState`](#selfstate)        |stan gry gracza                            |
 |`turn`         |[`Turn`](#turn)                  |wskazuje czyja tura                        |
@@ -113,7 +114,8 @@ Stan gry przeciwnika.
 |nazwa          |typ                              |opis                                       |
 |---------------|---------------------------------|-------------------------------------------|
 |`passed`       |`boolean`                        |czy gracz spasował                         |
-|`score`        |`int`                            |ilość punktów gracza                       |
+|`score`        |`int`                            |ilość wygranych rund                       |
+|`points`       |`int`                            |ilość punktów gracza                       |
 |`frontRow`     |[`Row`](#row)                    |pierwszy rząd                              |
 |`middleRow`    |[`Row`](#row)                    |środkowy rząd                              |
 |`rearRow`      |[`Row`](#row)                    |tylny rząd                                 |
