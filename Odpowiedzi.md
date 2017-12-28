@@ -67,6 +67,8 @@ Lista graczy
 
 
 ## `Player`
+**(typ)**
+
 Gracz
 
 **Pola**
@@ -92,7 +94,14 @@ Stan gracza.
 ## `GameStartedResponse`
 Rozpoczęcie gry. Alias dla [`GameState`](#gamestate)
 
+
+## `OpponentActionResponse`
+Przeciwnik wykonał ruch. Alias dla [`GameState`](#gamestate)
+
+
 ## `GameState`
+**(abstract / typ)**
+
 Stan gry.
 
 **Pola**
@@ -107,6 +116,8 @@ Stan gry.
 
 
 ## `OpponentState`
+**typ**
+
 Stan gry przeciwnika.
 
 **Pola**
@@ -123,6 +134,8 @@ Stan gry przeciwnika.
 
 
 ## `SelfState`
+**typ**
+
 Stan gry gracza. Dziedziczy po [`OpponentState`](#opponentstate).
 
 **Pola**
@@ -135,6 +148,8 @@ Dodatkowo:
 
 
 ## `Row`
+**typ**
+
 Rząd kart.
 
 **Pola**
@@ -143,9 +158,12 @@ Rząd kart.
 |---------------|---------------------------------|-------------------------------------------|
 |`elements`     |[`Card[]`](#card)                |karty w ręce                               |
 |`effects`       |[`Effect[]`](#effect)              |efekty działające na rząd                  |
+|`points`       |`int`                            |suma punktów w rzędzie                     |
 
 
 ## `Card`
+**typ**
+
 Karta.
 
 **Pola**
@@ -153,6 +171,7 @@ Karta.
 |nazwa          |typ                              |opis                                       |
 |---------------|---------------------------------|-------------------------------------------|
 |`name`         |`string`                         |nazwa karty (nazwa klasy karty)            |
+|`strength`     |`int`                            |aktualna siła / punkty karty               |
 
 
 ## `Turn`
