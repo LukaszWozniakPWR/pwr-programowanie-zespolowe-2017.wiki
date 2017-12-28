@@ -170,7 +170,7 @@ Karta.
 
 |nazwa          |typ                              |opis                                       |
 |---------------|---------------------------------|-------------------------------------------|
-|`name`         |`string`                         |nazwa karty (nazwa klasy karty)            |
+|`name`         |`enum`                           |nazwa karty (patrz `model/Cards.java`)     |
 |`strength`     |`int`                            |aktualna siła / punkty karty               |
 
 
