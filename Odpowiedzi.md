@@ -157,7 +157,7 @@ Rząd kart.
 |nazwa          |typ                              |opis                                       |
 |---------------|---------------------------------|-------------------------------------------|
 |`elements`     |[`Card[]`](#card)                |karty w ręce                               |
-|`effects`       |[`Effect[]`](#effect)              |efekty działające na rząd                  |
+|`effects`      |[`Effect[]`](#effect)            |efekty działające na rząd                  |
 |`points`       |`int`                            |suma punktów w rzędzie                     |
 
 
@@ -218,3 +218,27 @@ Położenie karty. Alias dla [`ActionResponse`](#actionresponse)
 ## `PassResponse`
 Spasowanie. Alias dla [`ActionResponse`](#actionresponse)
 
+
+## `GameEndedResponse`
+Informacja o zakończeniu rozgrywki. 
+
+**Pola**
+
+|nazwa          |typ                              |opis                                                 |
+|---------------|---------------------------------|-----------------------------------------------------|
+|`resason`      |[`GameEndReason`](#gameendreason)|powód zakończenia rozgrywki                          |
+
+
+
+## `GameEndReason`
+**(typ wyliczeniowy)**
+
+Powód zakończenia rozgrywki. 
+
+**Wartości**
+
+|nazwa                  |opis                                            |
+|-----------------------|------------------------------------------------|
+|`OPPONENT_DISCONNECTED`|przeciwnik się rozłączył                        |
+|`WON`                  |gra zakończona, gracz wygrał                    |
+|`LOST`                 |gra zakończona, gracz przegrał                  |
