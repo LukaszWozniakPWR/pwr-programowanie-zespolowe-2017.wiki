@@ -226,7 +226,7 @@ Informacja o zakończeniu rozgrywki.
 
 |nazwa          |typ                              |opis                                                 |
 |---------------|---------------------------------|-----------------------------------------------------|
-|`resason`      |[`GameEndReason`](#gameendreason)|powód zakończenia rozgrywki                          |
+|`reason`       |[`GameEndReason`](#gameendreason)|powód zakończenia rozgrywki                          |
 
 
 
